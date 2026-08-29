@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Book an Appointment — Hone</title>
+<meta name="description" content="Book an appointment at Hone by form or WhatsApp — we'll confirm your slot within one business day.">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="booking">
+
+  <!-- ============================= HEADER ============================= -->
+  <header class="site-header is-dark is-solid" id="siteHeader">
+    <div class="container">
+      <a href="index.html" class="logo"><img src="assets/hone-logo.png" alt="Hone Salon &amp; Asthetic"></a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="about.html" data-nav="about">About Us</a>
+        <a href="services.html" data-nav="services">Services</a>
+        <a href="blog.html" data-nav="blog">Blog</a>
+        <a href="contacts.html" data-nav="contacts">Contacts</a>
+      </nav>
+
+      <div class="nav-right">
+        <a href="booking.html" class="btn btn--ghost-light">
+          <span class="btn-text-full">Book an Appointment</span>
+        </a>
+        <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="nav-scrim" id="navScrim"></div>
+
+  <section class="page-hero container">
+    <p class="eyebrow" style="margin-bottom:1rem;">Book an Appointment</p>
+    <h1 class="display kinetic" style="font-size:clamp(2.4rem,7vw,5rem);">LET'S GET YOU BOOKED</h1>
+    <p class="section-lead">
+      Fill out the form below or message us directly on WhatsApp — whichever's easiest.
+      Our front desk confirms every request within one business day.
+    </p>
+  </section>
+
+  <!-- BOOKING -->
+  <section class="booking">
+    <div class="container booking-split">
+      <div>
+        <form class="booking__form" id="bookingForm" novalidate>
+          <div class="form-grid">
+            <div class="form-field">
+              <label for="fName">Name</label>
+              <input type="text" id="fName" name="name" placeholder="Your full name" required>
+            </div>
+            <div class="form-field">
+              <label for="fEmail">Email</label>
+              <input type="email" id="fEmail" name="email" placeholder="you@email.com" required>
+            </div>
+            <div class="form-field">
+              <label for="fService">Service</label>
+              <select id="fService" name="service">
+                <option value="">Select a service</option>
+              </select>
+            </div>
+            <div class="form-field">
+              <label for="fDate">Preferred date</label>
+              <input type="date" id="fDate" name="date">
+            </div>
+            <div class="form-field form-field--full">
+              <label>Preferred contact method</label>
+              <div class="contact-method">
+                <label><input type="radio" name="contactMethod" value="Email" checked><span>Email</span></label>
+                <label><input type="radio" name="contactMethod" value="Phone Call"><span>Phone Call</span></label>
+                <label><input type="radio" name="contactMethod" value="WhatsApp"><span>WhatsApp</span></label>
+              </div>
+            </div>
+            <div class="form-field form-field--full">
+              <label for="fMessage">Message (optional)</label>
+              <textarea id="fMessage" name="message" rows="3" placeholder="Anything we should know before your visit?"></textarea>
+            </div>
+          </div>
+          <button type="submit" class="btn btn--solid booking__submit">Request Appointment</button>
+          <p class="booking__note" id="bookingNote"></p>
+        </form>
+      </div>
+
+      <div>
+        <p class="eyebrow">Prefer to chat?</p>
+        <h2 class="display" style="font-size:clamp(1.6rem,3.6vw,2.2rem);margin:0.6rem 0 1rem;">Book Instantly on WhatsApp</h2>
+        <p style="color:rgba(255,255,255,0.72);line-height:1.65;">
+          Message our front desk directly — tell us the service and a day that works, and we'll confirm your slot in the chat.
+        </p>
+        <div class="whatsapp-card">
+          <span class="whatsapp-card__icon">💬</span>
+          <div class="whatsapp-card__text">
+            <strong>Hone Salon & Asthetic</strong>
+            <span>Usually replies within the hour</span>
+          </div>
+          <a href="#" id="whatsappBtn" class="btn btn--whatsapp" target="_blank" rel="noopener">Chat on WhatsApp</a>
+        </div>
+
+        <ul class="booking__list" style="margin-top:2.5rem;">
+          <li><b>Studio</b> 14 Aurora Lane, Lahore, Punjab</li>
+          <li><b>Phone</b> +92 300 000 0000</li>
+          <li><b>Hours</b> Tue–Sun, 10:00 – 20:00</li>
+        </ul>
+        <p style="margin-top:1.2rem;">
+          <a href="contacts.html" class="link-underline link-underline--light">Full studio info &amp; map</a>
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================= FOOTER ============================= -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer__brand">
+        <a href="index.html" class="logo"><img src="assets/hone-logo.png" alt="Hone Salon &amp; Asthetic"></a>
+        <p>Your glow begins here. A premium beauty studio for skin, body, and hair.</p>
+      </div>
+      <div class="footer__cols">
+        <div class="footer__col">
+          <h5>Studio</h5>
+          <ul>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="blog.html">Blog</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h5>Contact</h5>
+          <ul>
+            <li><a href="mailto:hello@hone-studio.com">hello@hone-studio.com</a></li>
+            <li><a href="tel:+923000000000">+92 300 000 0000</a></li>
+            <li><a href="booking.html">Book an Appointment</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="container footer__bottom">
+      <span>© <span id="year"></span> Hone Salon & Asthetic. All rights reserved.</span>
+      <span>Design reference build — for coursework use.</span>
+    </div>
+  </footer>
+
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

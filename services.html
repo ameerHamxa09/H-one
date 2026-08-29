@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Services — Hone</title>
+<meta name="description" content="Browse Hone's full menu of skin care, body rituals, and hair treatments — pricing, duration, and what's involved.">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="services">
+
+  <!-- ============================= HEADER ============================= -->
+  <header class="site-header is-dark is-solid" id="siteHeader">
+    <div class="container">
+      <a href="index.html" class="logo"><img src="assets/hone-logo.png" alt="Hone Salon &amp; Asthetic"></a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="about.html" data-nav="about">About Us</a>
+        <a href="services.html" data-nav="services" class="is-active">Services</a>
+        <a href="blog.html" data-nav="blog">Blog</a>
+        <a href="contacts.html" data-nav="contacts">Contacts</a>
+      </nav>
+
+      <div class="nav-right">
+        <a href="booking.html" class="btn btn--ghost-light">
+          <span class="btn-text-full">Book an Appointment</span>
+        </a>
+        <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="nav-scrim" id="navScrim"></div>
+
+  <section class="page-hero container">
+    <h1 class="display kinetic">
+      <span class="reveal" tabindex="0">OUR<span class="reveal__label">Services</span></span>
+      SERVICES
+    </h1>
+  </section>
+
+  <section class="container">
+    <div class="tab-grid" id="tabGrid"></div>
+
+    <div class="category-detail">
+      <h2 class="display category-detail__title" id="categoryTitle">All Services</h2>
+      <div class="category-detail__copy section-lead" id="categoryCopy" style="max-width:56ch;"></div>
+    </div>
+
+    <div class="services-grid" id="servicesGrid"></div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta-banner">
+    <h2 class="display">Not sure where to start?</h2>
+    <p>Book a free consultation and we'll build a plan around your skin, body, and hair goals.</p>
+    <a href="booking.html" class="btn btn--solid">Book an Appointment</a>
+  </section>
+
+  <!-- ============================= MODAL ============================= -->
+  <div class="modal-overlay" id="modalOverlay">
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal__close" id="modalClose" aria-label="Close">✕</button>
+      <div class="modal__images">
+        <img id="modalImg1" src="" alt="">
+        <img id="modalImg2" src="" alt="">
+      </div>
+      <div class="modal__body">
+        <div class="modal__rating">★★★★★ <span id="modalRating"></span></div>
+        <h3 class="display modal__title" id="modalTitle"></h3>
+        <div class="modal__meta">
+          <span id="modalPrice"></span>
+          <span class="dur">🕐 <span id="modalDuration"></span></span>
+        </div>
+        <p class="modal__desc" id="modalDesc"></p>
+        <div class="modal__block">
+          <h4>Ideal For</h4>
+          <p id="modalIdeal"></p>
+        </div>
+        <div class="modal__block">
+          <h4>What's Involved</h4>
+          <ul class="modal__involved" id="modalInvolved"></ul>
+        </div>
+        <a class="btn btn--solid" id="modalBook" href="booking.html">Book Now</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============================= FOOTER ============================= -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer__brand">
+        <a href="index.html" class="logo"><img src="assets/hone-logo.png" alt="Hone Salon &amp; Asthetic"></a>
+        <p>Your glow begins here. A premium beauty studio for skin, body, and hair.</p>
+      </div>
+      <div class="footer__cols">
+        <div class="footer__col">
+          <h5>Studio</h5>
+          <ul>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="blog.html" data-nav="blog">Blog</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h5>Contact</h5>
+          <ul>
+            <li><a href="mailto:hello@hone-studio.com">hello@hone-studio.com</a></li>
+            <li><a href="tel:+923000000000">+92 300 000 0000</a></li>
+            <li><a href="booking.html">Book an Appointment</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="container footer__bottom">
+      <span>© <span id="year"></span> Hone Salon & Asthetic. All rights reserved.</span>
+      <span>Design reference build — for coursework use.</span>
+    </div>
+  </footer>
+
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

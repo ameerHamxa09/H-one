@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contacts — Hone</title>
+<meta name="description" content="Hone studio address, hours, and contact details.">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="contacts">
+
+  <!-- ============================= HEADER ============================= -->
+  <header class="site-header is-dark is-solid" id="siteHeader">
+    <div class="container">
+      <a href="index.html" class="logo"><img src="assets/hone-logo.png" alt="Hone Salon &amp; Asthetic"></a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="about.html" data-nav="about">About Us</a>
+        <a href="services.html" data-nav="services">Services</a>
+        <a href="blog.html" data-nav="blog">Blog</a>
+        <a href="contacts.html" data-nav="contacts" class="is-active">Contacts</a>
+      </nav>
+
+      <div class="nav-right">
+        <a href="booking.html" class="btn btn--ghost-light">
+          <span class="btn-text-full">Book an Appointment</span>
+        </a>
+        <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="nav-scrim" id="navScrim"></div>
+
+  <section class="page-hero container">
+    <p class="eyebrow" style="margin-bottom:1rem;">Contacts</p>
+    <h1 class="display kinetic" style="font-size:clamp(2.4rem,7vw,5rem);">GET IN TOUCH</h1>
+    <p class="section-lead">
+      Studio address, hours, and the fastest ways to reach us. Ready to book?
+      Head over to the appointment page.
+    </p>
+  </section>
+
+  <!-- STUDIO INFO -->
+  <section class="container">
+    <div class="values-grid">
+      <div class="value-card">
+        <span class="num">Studio</span>
+        <h3>14 Aurora Lane</h3>
+        <p>Lahore, Punjab, Pakistan. Street parking available, entrance on the east side of the building.</p>
+      </div>
+      <div class="value-card">
+        <span class="num">Reach Us</span>
+        <h3>Phone &amp; Email</h3>
+        <p><a href="tel:+923000000000" class="link-underline">+92 300 000 0000</a><br>
+        <a href="mailto:hello@hone-studio.com" class="link-underline">hello@hone-studio.com</a></p>
+      </div>
+      <div class="value-card">
+        <span class="num">Hours</span>
+        <h3>Tue – Sun</h3>
+        <p>10:00 – 20:00. Closed Mondays for studio maintenance and staff training.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHAT TO EXPECT -->
+  <section class="container">
+    <div class="expect-list">
+      <div>
+        <h4>Arriving</h4>
+        <p>Please arrive 10 minutes early for a short consultation before your treatment begins.</p>
+      </div>
+      <div>
+        <h4>Rescheduling</h4>
+        <p>Need to change your slot? Give us at least 24 hours' notice by phone, email, or WhatsApp.</p>
+      </div>
+      <div>
+        <h4>First Visit</h4>
+        <p>New here? Mention it when booking — we'll build in extra time for a full consultation.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- MAP -->
+  <section class="container" style="padding-bottom:clamp(3rem, 6vw, 4rem);">
+    <div class="map-wrap">
+      <iframe
+        src="https://www.google.com/maps?q=Lahore,+Pakistan&output=embed"
+        title="Approximate studio location — Lahore, Pakistan"
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade">
+      </iframe>
+    </div>
+    <p class="map-caption">Approximate location — Lahore, Punjab. Exact studio address shared upon booking confirmation.</p>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta-banner">
+    <h2 class="display">Ready to book?</h2>
+    <p>Fill out the form or message us on WhatsApp — either way, we'll confirm within a day.</p>
+    <a href="booking.html" class="btn btn--solid">Book an Appointment</a>
+  </section>
+
+  <!-- ============================= FOOTER ============================= -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer__brand">
+        <a href="index.html" class="logo"><img src="assets/hone-logo.png" alt="Hone Salon &amp; Asthetic"></a>
+        <p>Your glow begins here. A premium beauty studio for skin, body, and hair.</p>
+      </div>
+      <div class="footer__cols">
+        <div class="footer__col">
+          <h5>Studio</h5>
+          <ul>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="blog.html">Blog</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h5>Contact</h5>
+          <ul>
+            <li><a href="mailto:hello@hone-studio.com">hello@hone-studio.com</a></li>
+            <li><a href="tel:+923000000000">+92 300 000 0000</a></li>
+            <li><a href="booking.html">Book an Appointment</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="container footer__bottom">
+      <span>© <span id="year"></span> Hone Salon & Asthetic. All rights reserved.</span>
+      <span>Design reference build — for coursework use.</span>
+    </div>
+  </footer>
+
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hone — Premium Beauty Studio</title>
+<meta name="description" content="Hone is a premium beauty studio for women, offering expert care for skin, body, and hair.">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="home">
+
+  <!-- ============================= HEADER ============================= -->
+  <header class="site-header is-light" id="siteHeader">
+    <div class="container">
+      <a href="index.html" class="logo"><img src="assets/hone-logo.png" alt="Hone Salon &amp; Asthetic"></a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="about.html" data-nav="about">About Us</a>
+        <a href="services.html" data-nav="services">Services</a>
+        <a href="blog.html" data-nav="blog">Blog</a>
+        <a href="contacts.html" data-nav="contacts">Contacts</a>
+      </nav>
+
+      <div class="nav-right">
+        <a href="booking.html" class="btn btn--ghost-light">
+          <span class="btn-text-full">Book an Appointment</span>
+        </a>
+        <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="nav-scrim" id="navScrim"></div>
+
+  <!-- HERO -->
+  <section class="hero">
+    <img class="hero__img" src="https://images.pexels.com/photos/144433/pexels-photo-144433.jpeg?auto=compress&cs=tinysrgb&w=1600" alt="Close-up portrait of a woman with freckles, bathed in warm natural light">
+    <div class="hero__scrim"></div>
+    <div class="container hero__content">
+      <p class="hero__kicker">Your glow begins here. Welcome to Hone.</p>
+      <a href="booking.html" class="link-underline link-underline--light">Book an Appointment</a>
+      <h1 class="display hero__title">SALON &amp; ASTHETIC</h1>
+    </div>
+  </section>
+
+  <!-- ABOUT TEASER -->
+  <section class="about container" id="about">
+    <h2 class="display kinetic">
+      <span class="kinetic-line">
+        <span class="reveal" tabindex="0">WE<span class="reveal__label">About Us</span></span>
+        HELP CREATE
+      </span>
+      <span class="kinetic-line">MOMENTS OF BEAUTY</span>
+      <span class="kinetic-line">
+        <span class="reveal" tabindex="0">FOR YOU<span class="reveal__label">About Us</span></span>
+        AND
+      </span>
+      <span class="kinetic-line">
+        <span class="reveal" tabindex="0">YOUR GLOW<span class="reveal__label">About Us</span></span>
+      </span>
+    </h2>
+    <p class="section-lead about__lead">
+      Hone is a premium beauty studio for women, offering expert care for skin, body, and hair.
+      We provide personalized consultations to select treatments that precisely address each client's individual needs.
+    </p>
+    <div class="about__cta">
+      <a href="about.html" class="link-underline">Read More</a>
+    </div>
+  </section>
+
+  <!-- SERVICES PREVIEW -->
+  <section class="services-preview container">
+    <div class="services-preview__head">
+      <h2 class="display kinetic" style="font-size:clamp(2.1rem,6vw,3.6rem)">OUR SERVICES</h2>
+    </div>
+    <div class="tile-grid" id="previewTiles"></div>
+    <div class="services-preview__foot">
+      <a href="services.html" class="link-underline">View All</a>
+    </div>
+  </section>
+
+  <!-- CTA BANNER -->
+  <section class="cta-banner">
+    <h2 class="display">Ready for your glow-up?</h2>
+    <p>Book a personalized consultation and we'll match you with the right treatment, the first time.</p>
+    <a href="booking.html" class="btn btn--solid">Book an Appointment</a>
+  </section>
+
+  <!-- ============================= FOOTER ============================= -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer__brand">
+        <a href="index.html" class="logo"><img src="assets/hone-logo.png" alt="Hone Salon &amp; Asthetic"></a>
+        <p>Your glow begins here. A premium beauty studio for skin, body, and hair.</p>
+      </div>
+      <div class="footer__cols">
+        <div class="footer__col">
+          <h5>Studio</h5>
+          <ul>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="blog.html">Blog</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h5>Contact</h5>
+          <ul>
+            <li><a href="mailto:hello@hone-studio.com">hello@hone-studio.com</a></li>
+            <li><a href="tel:+923000000000">+92 300 000 0000</a></li>
+            <li><a href="booking.html">Book an Appointment</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="container footer__bottom">
+      <span>© <span id="year"></span> Hone Salon & Asthetic. All rights reserved.</span>
+      <span>Design reference build — for coursework use.</span>
+    </div>
+  </footer>
+
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
